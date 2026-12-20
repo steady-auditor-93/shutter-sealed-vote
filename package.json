@@ -1,0 +1,16 @@
+{
+  "name": "shutter-sealed-vote",
+  "version": "1.0.0",
+  "description": "Sealed-ballot voting on Chiado via Shutter API \u2014 local encryption, threshold decryption at reveal",
+  "main": "index.js",
+  "scripts": {
+    "test": "node src/run-tests.mjs"
+  },
+  "keywords": [],
+  "author": "steady-auditor-93",
+  "license": "MIT",
+  "dependencies": {
+    "@shutter-network/shutter-sdk": "^0.0.2"
+  },
+  "type": "module"
+}
