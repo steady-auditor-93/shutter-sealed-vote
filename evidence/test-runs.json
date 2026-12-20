@@ -1,0 +1,454 @@
+{
+  "network": "Chiado testnet",
+  "apiBase": "https://shutter-api.chiado.staging.shutter.network/api",
+  "startedAt": "2026-12-20T21:32:45.295Z",
+  "finishedAt": "2026-12-20T21:41:30.790Z",
+  "options": [
+    "Alpha",
+    "Beta",
+    "Gamma"
+  ],
+  "elections": [
+    {
+      "election": 0,
+      "identityPrefix": "0x8ba2e33fd0f4f0de391007d809c59d33aefe6d91a8b1fc1d195ce700d4c04295",
+      "identity": "0x4f1839a33048db13000c1b865ff02b927949e2d8c8e1cab2d2f09d526ea815a8",
+      "eon": 16,
+      "eonKey": "0x8675347b53e2b1f0941b7ea6f0f89f6d3118deaf7452fd90a9d17fa6b4469d80895ba035420c2e19b7c5a95788ed23670dda180842f56c49690e8114a3bfd56d2b0d5e9e89568442902464fb2e44176629c0abea9d18d3142913ba607b0c6b7c",
+      "txHash": "0xd7a83d29cef9529a3b648e928b633977bd52cfb18467546e88d02ff9ee9fc923",
+      "txUrl": "https://gnosis-chiado.blockscout.com/tx/0xd7a83d29cef9529a3b648e928b633977bd52cfb18467546e88d02ff9ee9fc923",
+      "revealAt": 1797802440,
+      "registerMs": 1453,
+      "ballots": [
+        {
+          "voter": "voter-0-0",
+          "choice": "Alpha",
+          "ciphertext": "0x0394067c30d8114f57e2385d7e2ddba5f9d6adadb898b75356220e159115f1d2f25e2fce1c174c735627576b001b81adce16c1fcc6a0c282b70a9371e7bb905ab7e33aec2fcaad28414d652a6f863a7a0c090404169503a02292fe885248393968c1fef147309d8a3d82de799334f798258eb8194bb645551457b62af62f37f1e31b30d691a786b806f71481805a64f0e52fb888a63c5ac84d3c0150001ad2a8f2",
+          "encryptMs": 389,
+          "ciphertextBytes": 161,
+          "decrypted": "Alpha",
+          "decryptMs": 135,
+          "match": true
+        },
+        {
+          "voter": "voter-0-1",
+          "choice": "Beta",
+          "ciphertext": "0x03ab929b10fc80a53c2faf0ac2e25bbd62bc7f41ddc0d048782cb80671ec8fad67b8ee9a9927a7a3086ed173a43494d4f018205e4468419206771edc9bbeecf5853b0f7ee47950eb9b32e940bfefc5f278d993e5a4c7260cb5566a30b0b5fb1fc6e3e640a0f919c331e78caf9ec403f3a599b7bf6e40db98ae9fb846c5f0a8dcd09a6c7e855a5a22bb0afc84614e618e9bd0144fb13402453e42b27f25693dd459",
+          "encryptMs": 136,
+          "ciphertextBytes": 161,
+          "decrypted": "Beta",
+          "decryptMs": 182,
+          "match": true
+        },
+        {
+          "voter": "voter-0-2",
+          "choice": "Alpha",
+          "ciphertext": "0x038a9594e594b1de59830a20df970a4f8c5f68692852f7d3c3d543f886d48f923ebaf9f7eb5492c650456c8b2211967ca20132b9abe0a068ade901e2f7f425229ce24f30bf1cd9d9ab19b5370a8429666d98633f50e8cdbb39e3d67ec2d047313cabb3e0e3666d219133e92a7f032993d7a4bd8f610ae04ed5f839a4ad26970a19470e7de2f74ce2b3db23513a7ef5adeed46b31bc151b496c48ea84c61833819a",
+          "encryptMs": 189,
+          "ciphertextBytes": 161,
+          "decrypted": "Alpha",
+          "decryptMs": 100,
+          "match": true
+        },
+        {
+          "voter": "voter-0-3",
+          "choice": "Gamma",
+          "ciphertext": "0x03ac2759d51fbd54b4ae57de73bb6c6a1c42badf7bd29aa6791a104cec643fc916af68176e7993373cfe849a8fe7135d9706728f431833cd107cff8c66818ea8273bcbaa2a8c5f8eb00ca7e4cc2c0c62341a1990490d6a8ca462481e482031e63336283ad5fdda2fd0c87aee834fd55a7236eaece5d048311dcf89a8712ad080dcd2f76a01b0cfbb3515fce7de6deac4e96a3d6303b4553e2234859bc931f6aa20",
+          "encryptMs": 193,
+          "ciphertextBytes": 161,
+          "decrypted": "Gamma",
+          "decryptMs": 84,
+          "match": true
+        },
+        {
+          "voter": "voter-0-4",
+          "choice": "Beta",
+          "ciphertext": "0x039680db1180242a3b1de3c11d4f377eba13e7915f5b860699e09ebfc7b45a8c96a57c1a615dca95a1bbdb2b616797c00806b671217becb28a0ad53b5b4ba8792239898a9b056069942f5d73c29c7b2a2b730f83eebf8c65d801da70ba3e4905409dda8af06274764bd54962fe034e93879f78449fadbcb7c656cee4d0215e50d8baee20be8282e2fa518bdae310c0a77faf65e2d5f712eb3a788de9aaa6a8c5ba",
+          "encryptMs": 190,
+          "ciphertextBytes": 161,
+          "decrypted": "Beta",
+          "decryptMs": 31,
+          "match": true
+        },
+        {
+          "voter": "voter-0-5",
+          "choice": "Alpha",
+          "ciphertext": "0x03b44a2f74c378e68b2a3da7e4318c0bd9afb877c0c89ae47ebc7d56fe6e573562e20d8c11992f1b3704f47edbff4f26a311be842d095588f7ac985673a947beaccb0c35463ce6f770bc7639ea612c6d69c652a6a4739fc1f1228bdd618c83807ac5daf69567512b565818a916dbe699beacf87d51788063bfa794e0fbe32a08f170d39369fff79f18eb186a85f7cf41ecb842299a940aa5364b99f34c322daedc",
+          "encryptMs": 113,
+          "ciphertextBytes": 161,
+          "decrypted": "Alpha",
+          "decryptMs": 29,
+          "match": true
+        }
+      ],
+      "failures": [],
+      "encDataMs": 1296,
+      "epochId": "0x8cfc65142d37e82bf23eb6133193e2e88f8ee01605e4bdd0ee38a20dce73c13ace1a1296b4c63601b4e62cfe0695c26f",
+      "identityMatches": true,
+      "earlyKey": {
+        "obtained": false,
+        "error": "GET /time/get_decryption_key -> HTTP 400: {\"description\":\"identity has not been registerd yet\",\"statusCode\":400}"
+      },
+      "keyAttempts": 2,
+      "keyFetchMs": 7848,
+      "keyObtained": true,
+      "apiCrossCheck": {
+        "decrypted": "Alpha",
+        "match": true,
+        "ms": 2079
+      },
+      "tally": {
+        "counts": {
+          "Alpha": 3,
+          "Beta": 2,
+          "Gamma": 1
+        },
+        "invalid": []
+      },
+      "plaintextControl": {
+        "counts": {
+          "Alpha": 3,
+          "Beta": 2,
+          "Gamma": 1
+        },
+        "invalid": []
+      },
+      "tallyMatchesControl": true
+    },
+    {
+      "election": 1,
+      "identityPrefix": "0xa694dc5c752d6079b00bbf0644959867e54e0b3acf34716369576a60245fc47e",
+      "identity": "0x82e93e5311e2bb2b8d9cc060f1f55e53fd15df3fdc6b1d93faca392bf1f582b8",
+      "eon": 16,
+      "eonKey": "0x8675347b53e2b1f0941b7ea6f0f89f6d3118deaf7452fd90a9d17fa6b4469d80895ba035420c2e19b7c5a95788ed23670dda180842f56c49690e8114a3bfd56d2b0d5e9e89568442902464fb2e44176629c0abea9d18d3142913ba607b0c6b7c",
+      "txHash": "0x8667e6c62fc35d308f7949242ae3218ab34319a860d3ad0bfaffe08a76f2942d",
+      "txUrl": "https://gnosis-chiado.blockscout.com/tx/0x8667e6c62fc35d308f7949242ae3218ab34319a860d3ad0bfaffe08a76f2942d",
+      "revealAt": 1797802558,
+      "registerMs": 224,
+      "ballots": [
+        {
+          "voter": "voter-1-0",
+          "choice": "Gamma",
+          "ciphertext": "0x0387d4c62f663a7d827aefa37629bd0709d2738fa652b6fd18e56fd00aedc36c81bb3d99cf05a0dc6abd83453f76237ebd0a4214acf2a45c26d84100428ad127dec3c6f534985752296f84f3bfe2f8e186c981d682effaee535be4a5fd205678e6ccfd6d289a6988d5ec92905d2e5cbea2cd92562791397f730f4f76561285bfe9a352e9bcbc35bdf05f110c29eaf4b0e991fe5b7b96f60b1cfea75cc697ba05c9",
+          "encryptMs": 149,
+          "ciphertextBytes": 161,
+          "decrypted": "Gamma",
+          "decryptMs": 92,
+          "match": true
+        },
+        {
+          "voter": "voter-1-1",
+          "choice": "Gamma",
+          "ciphertext": "0x03a5bd8544b02436e97ad5da7d581469070d58b14bc9aefb0d86ee799075861705cf5442537de10c755069806cc7af74f31807a2ba44e7c463e4f970333828fa6697ae701e858ee524c0854f040fc219ce4cfcacb342c37d96b614c9a9648d309e0561cf23d8113d7bb0c94dd77ab840b380699c050defeb7ba8954350259ab625e627b34b078a7c8b003672b9100e57bf613262d6bb06ab72f917cfa0cccc2229",
+          "encryptMs": 105,
+          "ciphertextBytes": 161,
+          "decrypted": "Gamma",
+          "decryptMs": 97,
+          "match": true
+        },
+        {
+          "voter": "voter-1-2",
+          "choice": "Beta",
+          "ciphertext": "0x03b007567dd1adb6786fff475f50ab01cdfc0d78b70eb6627d60dc7e66f056d1992f53f926c27eec165340047f7b40a2a707a105a0fc7ce82d891888a0fc069ba76f50a617495be2b6b4fb21f9f63f53b67b26f7c98d2a8f9338a03cb621e9c0921f380ea5f90709ad91298ad92ca43794177fcf842c6f4f3389cf97593c3e1d3288ce2ef806c483c33cfd6ad140cda23e1aa042a0d57ae54adc0b35212cd329a4",
+          "encryptMs": 100,
+          "ciphertextBytes": 161,
+          "decrypted": "Beta",
+          "decryptMs": 95,
+          "match": true
+        },
+        {
+          "voter": "voter-1-3",
+          "choice": "Alpha",
+          "ciphertext": "0x03a764481957fce203e9afab388c96ba33cbb501669c2cd1f48a52f3977e6c3314690363a58d0aa5cb582b959d1fd49a6705a63654258e96e45e387bd1116edb9c07c99d614d4f9c31cf6fdd777917205db1cb183c407831250d61f6862bed926ee9394696c9d246ba781b9f340a460dd8fc87989e6ced6f891fc18c6604e2e26e1c99e7d800d1908b63b6e2f8a6b87738bbc8e93f3424ce6e0afdd15f947447e9",
+          "encryptMs": 95,
+          "ciphertextBytes": 161,
+          "decrypted": "Alpha",
+          "decryptMs": 86,
+          "match": true
+        },
+        {
+          "voter": "voter-1-4",
+          "choice": "Gamma",
+          "ciphertext": "0x03a8f6805cc1a7d490ac44e1d361d02176dc0344ed7d26729e2c516abe5042b0b83371c5ae13bdd28d67dad6c09710fb1106502e4f35a8c8de8f225b7404b1a97d7b2d84a24ce0263101d5b0afe2bdb8a192da8f219028766a8e78c027ed122ddf644d8399f85eb24dc6a11cafa54121f9cb8f0a525a62035ab495059ab4bdfe86f69e51985a927cf66e14fa78f18b5c7d0a42f8e79feda60f19f01e6d4aeb8bae",
+          "encryptMs": 135,
+          "ciphertextBytes": 161,
+          "decrypted": "Gamma",
+          "decryptMs": 30,
+          "match": true
+        },
+        {
+          "voter": "voter-1-5",
+          "choice": "Beta",
+          "ciphertext": "0x03a023793e34133ddc3a516cd1dcde127833e57ab4b3f5aaa28dedfa7b14bc9eb2a72abd9c92b0be55f9e99be57b8e54fb124a35caf53aa5cce351e203ee5a69bd1220c5840ed5c61e27d7f673c0bd730564c3268e421c44f8a436c0a45e54556061bb3253e44a6c4f456c34f8341318614e3a3ef5880ec2953f4271d3ca5f4d8cc8994c0fdac844b6fef1f875ab607f3c8bfce36bf00caf650b0e184e2b8d7176",
+          "encryptMs": 168,
+          "ciphertextBytes": 161,
+          "decrypted": "Beta",
+          "decryptMs": 32,
+          "match": true
+        }
+      ],
+      "failures": [],
+      "encDataMs": 167,
+      "epochId": "0x885f9a82f791d4c772a0924eaa5f5a1af1c23a2e5ee2ae27a2a193d26ee80e41fc40e1f8449acd3abab51ff1bde964b5",
+      "identityMatches": true,
+      "keyAttempts": 3,
+      "keyFetchMs": 15544,
+      "keyObtained": true,
+      "apiCrossCheck": {
+        "decrypted": "Gamma",
+        "match": true,
+        "ms": 1985
+      },
+      "tally": {
+        "counts": {
+          "Alpha": 1,
+          "Beta": 2,
+          "Gamma": 3
+        },
+        "invalid": []
+      },
+      "plaintextControl": {
+        "counts": {
+          "Alpha": 1,
+          "Beta": 2,
+          "Gamma": 3
+        },
+        "invalid": []
+      },
+      "tallyMatchesControl": true
+    },
+    {
+      "election": 2,
+      "identityPrefix": "0xc6c39155ebfa4a7535ba6565a349c177c1702160a0828e7c317161995b62a195",
+      "identity": "0x54fdadee1db9bf6c2ad328b6c7de23407439177445a5125e140d44113c521bbc",
+      "eon": 16,
+      "eonKey": "0x8675347b53e2b1f0941b7ea6f0f89f6d3118deaf7452fd90a9d17fa6b4469d80895ba035420c2e19b7c5a95788ed23670dda180842f56c49690e8114a3bfd56d2b0d5e9e89568442902464fb2e44176629c0abea9d18d3142913ba607b0c6b7c",
+      "txHash": "0x6ad4e29d0abcf0e53a75b840b229c25c3ba96300ce40e0b6d2af42474f66ae7a",
+      "txUrl": "https://gnosis-chiado.blockscout.com/tx/0x6ad4e29d0abcf0e53a75b840b229c25c3ba96300ce40e0b6d2af42474f66ae7a",
+      "revealAt": 1797802713,
+      "registerMs": 173,
+      "ballots": [
+        {
+          "voter": "voter-2-0",
+          "choice": "Beta",
+          "ciphertext": "0x03b00400fcfa913cbfcf16d2070437c7b0e37a3ea70ab492c2086a66643e362a5b25b5906d73ff1842006c49acfe6d769016f0b0e6f4b2e5153870780da4d44b50c49e8b9616b0fb60411cd812e5bb81195b27bd2b1ba2ab6bc08cd6a9b0aae20fd9d97621c8116dca631a04c0de91c24b8fba80b214b5849abae11a6fbd3160317986d5a83c863973d6b27b62b186c1681e4da4e0e9d2c92b5b3389b24a23a5d7",
+          "encryptMs": 189,
+          "ciphertextBytes": 161,
+          "decrypted": "Beta",
+          "decryptMs": 98,
+          "match": true
+        },
+        {
+          "voter": "voter-2-1",
+          "choice": "Alpha",
+          "ciphertext": "0x03acd8cfb7de0e85813a8f7a029259c32d1a6468e20766286fe97bac915a4182b3b525894b73e3646ffb8b1c4655514a400d05f5d574568a8be58d0485e7f8f01c2247d1bbc25e0efa5f1a92fb5ef5bbc5c8ac0cf8020385746a212fedfc0a086a237c50c931137abd069bf7419dba5ab94669c7eff36b40f956017b0679df4bcdb93974bf8b78ba6870b8af5a53fd287edb1103677db62571592c6f2f71227d96",
+          "encryptMs": 213,
+          "ciphertextBytes": 161,
+          "decrypted": "Alpha",
+          "decryptMs": 112,
+          "match": true
+        },
+        {
+          "voter": "voter-2-2",
+          "choice": "Beta",
+          "ciphertext": "0x03a8e1a23504f924f9adb647cb71fdef1918c307c901ae90f54dce61cabd9818d28aa07586dbfe87e63b604d1d9616b5b20c64c31976835542370ed1279a88c91662fa4b5c1831d2da25569803bc2d24bc2f181dc6ee9f489a2cc5bf4308797f9bbb08c3571a17e09d78d748c4e4328643d5a27e9abd84a0198f87410b71ba0c3be078616a52f7abd5915229b667dd9b0bee4924be6ecf6e13c8c9a8a1f431ee46",
+          "encryptMs": 300,
+          "ciphertextBytes": 161,
+          "decrypted": "Beta",
+          "decryptMs": 76,
+          "match": true
+        },
+        {
+          "voter": "voter-2-3",
+          "choice": "Beta",
+          "ciphertext": "0x0383e00bdcff60efd3fb529535128ca68e010682576a20174802d921cc5703cb15458096c1ceadaf5b5f9f31962dbad7a50cdf6577c1c02b4c3b8025024a41fc3976beed5c1c17516f9fbd595f35d62f6307e339efbbfe25620f41e40d30218616e4e4e19fc65ee777b4cbfd7a3ea389f251ca45d6d0cfdf90b1f4ea59df99c1cd2bf0a03df116051276ad04b855d1b92257f4cb0a96bb9ab073326e563d9a5a50",
+          "encryptMs": 199,
+          "ciphertextBytes": 161,
+          "decrypted": "Beta",
+          "decryptMs": 81,
+          "match": true
+        },
+        {
+          "voter": "voter-2-4",
+          "choice": "Gamma",
+          "ciphertext": "0x03936adfe100781a7619d1dddcd8afec8c6124bd250a6746af50abb067acf285972c693b7c53442a61d1dcf77eb98048ac1915d876da6a9e461aba91a14413a28189d080527b6c630a62926913710fa3b23356501f17915d2e4c36df5c6cef77c6932aca73d09ec7fba049da1311d0f5545e63e11bdfdf1731e96e7a1e1df6f8c38427a9785aeaa06b0ece0db40f7a9b3bc8996c781ed862a2abf75617236e1c2e",
+          "encryptMs": 128,
+          "ciphertextBytes": 161,
+          "decrypted": "Gamma",
+          "decryptMs": 29,
+          "match": true
+        },
+        {
+          "voter": "voter-2-5",
+          "choice": "Alpha",
+          "ciphertext": "0x03b8760af20ad6b7bd5516914ce4985e1c88463edc095454d3a68cecba4bd68361c92bb809c4e1fb5ec32b681c2b27bc001216594daa4b50d314e800913d6f1a41d45964d9d252ed3d36aba2d928f0f2d6be09a2432bcbdb49f3cc9cabc041217a2aecd1c4fa0e5d8283fd70597d501d4b2b648bbcf154d33d396ef3671e1c7494d96012f74b3e503d688d6b9611eb36fc76ace60334f2c3a46645fa139881a02e",
+          "encryptMs": 194,
+          "ciphertextBytes": 161,
+          "decrypted": "Alpha",
+          "decryptMs": 28,
+          "match": true
+        }
+      ],
+      "failures": [],
+      "encDataMs": 184,
+      "epochId": "0x86ec33d93b4e54bd9ad3a3ab915fb17eb2e83f672e0afcf9d595c9a7b409c1a0c2502b7847f7edd5405599158b14e37c",
+      "identityMatches": true,
+      "keyAttempts": 1,
+      "keyFetchMs": 1264,
+      "keyObtained": true,
+      "apiCrossCheck": {
+        "decrypted": "Beta",
+        "match": true,
+        "ms": 1961
+      },
+      "tally": {
+        "counts": {
+          "Alpha": 2,
+          "Beta": 3,
+          "Gamma": 1
+        },
+        "invalid": []
+      },
+      "plaintextControl": {
+        "counts": {
+          "Alpha": 2,
+          "Beta": 3,
+          "Gamma": 1
+        },
+        "invalid": []
+      },
+      "tallyMatchesControl": true
+    },
+    {
+      "election": 3,
+      "identityPrefix": "0xe2adca18678b91b10bccfdd7b253f633f3a0d99f4c2fefe8b76a49aff28db0f5",
+      "identity": "0xa59616ed4dac3cc1466a4631bfb000d3db0e7fc9ff56cb48b7f26921abd6d7de",
+      "eon": 16,
+      "eonKey": "0x8675347b53e2b1f0941b7ea6f0f89f6d3118deaf7452fd90a9d17fa6b4469d80895ba035420c2e19b7c5a95788ed23670dda180842f56c49690e8114a3bfd56d2b0d5e9e89568442902464fb2e44176629c0abea9d18d3142913ba607b0c6b7c",
+      "txHash": "0x9df9b48f1c6f5d66f4bfbdfe491f41a7db7a0ca6132240232ed7b31b8c85a2d2",
+      "txUrl": "https://gnosis-chiado.blockscout.com/tx/0x9df9b48f1c6f5d66f4bfbdfe491f41a7db7a0ca6132240232ed7b31b8c85a2d2",
+      "revealAt": 1797802884,
+      "registerMs": 197,
+      "ballots": [
+        {
+          "voter": "voter-3-0",
+          "choice": "Alpha",
+          "ciphertext": "0x03a2e0dc4e123492ba57590ec721f5abe48cafb0f43afa1b9b8ca06fc966c0028fceaff74a75bbc64620e89bca7b60cb5e0bd4106c6a33653918368c1163b70eef2be83ee69ecf27c06898a80aa6a7b55e816e926fd7ad2b5c1ef55c0eb519c78eca5a08e32c0f7027548ac2d3d59eab579fce32cfa61957608de3677a41e3a70de31a2d1b5ad17b62f4588e67baae49d3fd708db77c44405aa2dbc07f5e0ec0ec",
+          "encryptMs": 185,
+          "ciphertextBytes": 161,
+          "decrypted": "Alpha",
+          "decryptMs": 28,
+          "match": true
+        },
+        {
+          "voter": "voter-3-1",
+          "choice": "Alpha",
+          "ciphertext": "0x03896984085df356ea5d96bd65402d9be6a6bb48f3b310ea7fd4746233cdd2f8466a028c2d4ab2a14e8c9996ca4846e5c514d1d605fec36f5e2ab8e5fae3c7bb99c2fc9f96df7f7ffa8db490ea2345c4719b545d1e80fbf2e3d4a6d1aab2f6f2d3c95d31eb72d66f1ad53cc9b5554f17d3486297397c3e43606ea3504e18b8e383ab1c76574af06897913cf03cde67456c5fd105120c50090082edac3d64bd24f7",
+          "encryptMs": 129,
+          "ciphertextBytes": 161,
+          "decrypted": "Alpha",
+          "decryptMs": 71,
+          "match": true
+        },
+        {
+          "voter": "voter-3-2",
+          "choice": "Gamma",
+          "ciphertext": "0x03a8ab8b5c695ef443e141ea21a56cc408b362fc468000cb30ba2f7aa46f271dadf65a048c8765b797d75f2481631b9b6e1041fb4dd3d4f33700d10e9450bae96290b3633814c353ee74f9358ac43705f453415aeaddf18ac9a3f64092a63f932f50f1820ac4567b66f9bc97832305c9f28cff32ad33d88d50fad99326448a226a81fd70d3988f6f606c2f35f3f22a0da904f8c10014f21dd32bbdb928be26a899",
+          "encryptMs": 115,
+          "ciphertextBytes": 161,
+          "decrypted": "Gamma",
+          "decryptMs": 32,
+          "match": true
+        },
+        {
+          "voter": "voter-3-3",
+          "choice": "Beta",
+          "ciphertext": "0x03a8d11d545518b77444cd3a079d83251c28678692777b65e1075e5b807dddc0c44aa6174153af8c707aabb5db7513d3c6141807af7566756ff76acad91e5179db1fcec9ecb40d3dd374315a3e4cfb5d1b3dedfd66dd3daa0ca85b6e27a3dffe7b3f7a89c80b3c8e70750cd3c7ba6e61b66dc02335dffb65082c422853ed9e2cb64a2388aa5f73d4af1c9e4017bb97cbac9f2e6cf660d62f334b2a186f5c8a1d30",
+          "encryptMs": 151,
+          "ciphertextBytes": 161,
+          "decrypted": "Beta",
+          "decryptMs": 86,
+          "match": true
+        },
+        {
+          "voter": "voter-3-4",
+          "choice": "Alpha",
+          "ciphertext": "0x03a01f3f057cd5a05f70758e4d530d3a09aceaf52a080d990c76b938fe9665676eef0c6cf3e5ce6e5d37707a2352c6b2a71523b09896851fce7036a75ac6afe15d2a92de7e8ae15e9255c40ff47f4a8bcb627f2e1b542c57a28d093ab537bece74c6ece1a7ddcd0b5f1522c3b82b6eb6ad92c6280cf3ef702bb735de5ef2bccd4dd4caa02f1dae51d708a3ad1870e23ed35159106a5a7fd19f3afcc37b79f61e65",
+          "encryptMs": 132,
+          "ciphertextBytes": 161,
+          "decrypted": "Alpha",
+          "decryptMs": 28,
+          "match": true
+        },
+        {
+          "voter": "voter-3-5",
+          "choice": "Gamma",
+          "ciphertext": "0x038267f06b51bc089af3c14f6a1b787f4622aba526ee1912f6db48684ad551651dfdb07928be9ac3b3e5dc15960bed50a7039e34a9b08a8180314f501190a95b450d9565a67bc20dbddb1e87d0d8da678a1e25e750cd4c5f6058dbbbb4597529fc5cf079831ba49a07a3abcbd53db1ab9c2b79973b0791c81807724293a5cc040f98650994407db8dc842142db62a94aa9d43dbb0689b5a6eefbed3ad8ee63e90d",
+          "encryptMs": 194,
+          "ciphertextBytes": 161,
+          "decrypted": "Gamma",
+          "decryptMs": 75,
+          "match": true
+        }
+      ],
+      "failures": [],
+      "encDataMs": 199,
+      "epochId": "0xb049b482bc8d747326779b26e887e0b0435303e6c5e2c4ff6c529244c727dbfce439ef3cb30b7c885d780660ace6c5ce",
+      "identityMatches": true,
+      "keyAttempts": 1,
+      "keyFetchMs": 1840,
+      "keyObtained": true,
+      "apiCrossCheck": {
+        "decrypted": "Alpha",
+        "match": true,
+        "ms": 1467
+      },
+      "tally": {
+        "counts": {
+          "Alpha": 3,
+          "Beta": 1,
+          "Gamma": 2
+        },
+        "invalid": []
+      },
+      "plaintextControl": {
+        "counts": {
+          "Alpha": 3,
+          "Beta": 1,
+          "Gamma": 2
+        },
+        "invalid": []
+      },
+      "tallyMatchesControl": true
+    }
+  ],
+  "stats": {
+    "runs": 24,
+    "matched": 24,
+    "failures": [],
+    "encryptMs": {
+      "min": 95,
+      "max": 389,
+      "avg": 170
+    },
+    "decryptMs": {
+      "min": 28,
+      "max": 182,
+      "avg": 72
+    },
+    "registerMs": [
+      1453,
+      224,
+      173,
+      197
+    ],
+    "keyFetchMs": [
+      7848,
+      15544,
+      1264,
+      1840
+    ],
+    "apiCalls": 20,
+    "apiErrors": 4
+  }
+}
